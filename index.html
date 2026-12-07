@@ -1,11 +1,11 @@
-
-
+ 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Getting Started with HTML5</title>
+    <title>مدونتي التقنية</title>
 
     <style>
         * {
@@ -15,23 +15,22 @@
         body {
             font-family: Arial, sans-serif;
             margin: 0;
-            padding: 0;
-            background-color: #f4f6f8;
+            background-color: #f2f5f7;
             color: #333;
-            line-height: 1.7;
+            line-height: 1.8;
         }
 
         header {
-            background-color: #e85d04;
+            background-color: #183b56;
             color: white;
             text-align: center;
             padding: 25px;
         }
 
         nav {
-            background-color: #333;
-            padding: 15px;
+            background-color: #245675;
             text-align: center;
+            padding: 12px;
         }
 
         nav a {
@@ -41,33 +40,37 @@
         }
 
         nav a:hover {
-            color: #ffba08;
+            text-decoration: underline;
         }
 
         main {
-            display: flex;
-            gap: 20px;
             max-width: 1100px;
             margin: 25px auto;
             padding: 15px;
+            display: flex;
+            gap: 20px;
+        }
+
+        article, aside {
+            background-color: rgb(218, 213, 213);
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #1f1e1e12;
         }
 
         article {
-            background-color: white;
-            padding: 25px;
             flex: 3;
-            border-radius: 10px;
         }
 
         aside {
-            background-color: white;
-            padding: 20px;
             flex: 1;
-            border-radius: 10px;
         }
 
-        h2 {
-            color: #e85d04;
+        article header {
+            background: none;
+            color: #5a6e7e;
+            padding: 0;
+            text-align: right;
         }
 
         figure {
@@ -78,42 +81,25 @@
         figure img {
             width: 100%;
             max-width: 600px;
+            height: auto;
             border-radius: 10px;
         }
 
         figcaption {
-            color: #666;
+            color: #91bbdd;
             font-size: 14px;
         }
 
-        iframe {
-            width: 100%;
-            max-width: 560px;
-            height: 315px;
-            border: none;
-            border-radius: 10px;
-        }
-
         footer {
-            background-color: #333;
-            color: white;
+            background-color: #0d202e;
+            color: rgb(250, 247, 247);
             text-align: center;
-            padding: 20px;
-            margin-top: 20px;
-        }
-
-        footer a {
-            color: #ffba08;
+            padding: 15px;
         }
 
         @media (max-width: 700px) {
             main {
                 flex-direction: column;
-            }
-
-            nav a {
-                display: inline-block;
-                margin: 5px;
             }
         }
     </style>
@@ -121,113 +107,103 @@
 
 <body>
 
-    <header id="home">
-        <h1>My Tech Blog</h1>
-        <p>Learn About Web Development</p>
+    <header>
+        <h1>مدونتي التقنية</h1>
+        <p>نافذتك إلى عالم التكنولوجيا وتطوير الويب</p>
     </header>
 
     <nav>
-        <a href="#home">Home</a>
-        <a href="#article">Articles</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <a href="#">الرئيسية</a>
+        <a href="#">المقالات</a>
+        <a href="#">التكنولوجيا</a>
+        <a href="#">اتصل بنا</a>
     </nav>
 
     <main>
 
-        <article id="article">
+        <article>
 
             <header>
-                <h2>Getting Started with HTML5</h2>
-                <p>By Shams Salem | December 5, 2026</p>
+                <h2>HTML5 وأهميتها في تصميم مواقع الإنترنت</h2>
+                <p>تاريخ النشر: 5 ديسمبر 2026</p>
             </header>
 
             <section>
-                <h2>What is HTML5?</h2>
+                <h3>ما هي HTML5؟</h3>
 
                 <p>
-                    HTML5 is the latest major version of HTML.
-                    It is used to create and structure content
-                    on the web. HTML5 makes websites more
-                    organized and interactive.
+                    HTML5 هي الإصدار الحديث من لغة HTML،
+                    وهي اللغة الأساسية المستخدمة في بناء صفحات
+                    الويب وتنظيم محتواها.
+                </p>
+            </section>
+
+            <section>
+                <h3>أهمية HTML5</h3>
+
+                <p>
+                    تساعد HTML5 المطورين على إنشاء صفحات ويب
+                    منظمة من خلال استخدام العناصر الدلالية،
+                    التي توضح وظيفة كل جزء من أجزاء الصفحة.
                 </p>
 
                 <figure>
-                    <img src="image.png"
-                         alt="HTML5 Web Development and Coding">
+                    <img src="image.png"                                      
+                        
+                         alt="رسم توضيحي لتطوير مواقع الإنترنت">
 
                     <figcaption>
-                        An introduction to HTML5 and web development.
+                        صورة توضيحية عن تصميم وتطوير مواقع الويب
                     </figcaption>
                 </figure>
             </section>
 
             <section>
-                <h2>Why Learn HTML5?</h2>
+                <h3>أهم العناصر الدلالية في HTML5</h3>
 
                 <p>
-                    Learning HTML5 is an important step
-                    for anyone who wants to become a web developer.
-                    It provides many useful features for building
-                    modern websites.
+                    من أهم العناصر الدلالية:
+                    header و nav و main و article
+                    و section و aside و footer.
                 </p>
 
-                <ul>
-                    <li>Easy to learn and use.</li>
-                    <li>Supports audio and video.</li>
-                    <li>Helps create structured web pages.</li>
-                    <li>Works with CSS and JavaScript.</li>
-                </ul>
-            </section>
-
+                <p>
+ 
             <section>
-                <h2>Video Tutorial</h2>
+                <h3>أهم العناصر الدلالية في HTML5</h3>
 
                 <p>
-                    Watch this video to learn more about HTML5:
+                    من أهم العناصر الدلالية:
+                    header و nav و main و article
+                    و section و aside و footer.
                 </p>
 
-                <iframe
-                    src="https://www.youtube.com/embed/UB1030FR-EE"
-                    title="HTML5 Tutorial"
-                    allowfullscreen>
-                </iframe>
+                <p>
+                    تساعد هذه العناصر على تنظيم محتوى الصفحة
+                    وتسهيل فهمه من قبل المتصفح والمستخدم.
+                </p>
             </section>
+
+            <footer>
+                <p>إعداد: طالبة نظم المعلومات الإدارية</p>
+            </footer>
 
         </article>
 
-        <aside id="about">
+        <aside>
+            <h3>معلومات جانبية</h3>
 
-            <section>
-                <h2>Related Articles</h2>
-
-                <ul>
-                    <li><a href="#article">CSS Flexbox Guide</a></li>
-                    <li><a href="#article">JavaScript Basics</a></li>
-                    <li><a href="#article">Responsive Web Design</a></li>
-                    <li><a href="#article">Introduction to CSS</a></li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>About the Author</h2>
-
-                <p>
-                    Shams Salem is a Management Information
-                    Systems student interested in technology
-                    and web development.
-                </p>
-            </section>
-
+            <p>
+                HTML هي أساس بناء صفحات الإنترنت،
+                ويمكن استخدام CSS لتنسيق الصفحات
+                وإضافة الألوان والتصاميم.
+            </p>
         </aside>
 
     </main>
 
-    <footer id="contact">
-        <p>Contact: <a href="mailto:shams@example.com">
-            Email Me</a></p>
-
-        <p>&copy; 2026 My Tech Blog. All Rights Reserved.</p>
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026</p>
     </footer>
 
 </body>
