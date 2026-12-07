@@ -1,1 +1,234 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Started with HTML5</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #e85d04;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            color: #ffba08;
+        }
+
+        main {
+            display: flex;
+            gap: 20px;
+            max-width: 1100px;
+            margin: 25px auto;
+            padding: 15px;
+        }
+
+        article {
+            background-color: white;
+            padding: 25px;
+            flex: 3;
+            border-radius: 10px;
+        }
+
+        aside {
+            background-color: white;
+            padding: 20px;
+            flex: 1;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #e85d04;
+        }
+
+        figure {
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        figure img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        figcaption {
+            color: #666;
+            font-size: 14px;
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 560px;
+            height: 315px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: #ffba08;
+        }
+
+        @media (max-width: 700px) {
+            main {
+                flex-direction: column;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <h1>My Tech Blog</h1>
+        <p>Learn About Web Development</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#article">Articles</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <article id="article">
+
+            <header>
+                <h2>Getting Started with HTML5</h2>
+                <p>By Shams Salem | December 5, 2026</p>
+            </header>
+
+            <section>
+                <h2>What is HTML5?</h2>
+
+                <p>
+                    HTML5 is the latest major version of HTML.
+                    It is used to create and structure content
+                    on the web. HTML5 makes websites more
+                    organized and interactive.
+                </p>
+
+                <figure>
+                    <img src="image.png"
+                         alt="HTML5 Web Development and Coding">
+
+                    <figcaption>
+                        An introduction to HTML5 and web development.
+                    </figcaption>
+                </figure>
+            </section>
+
+            <section>
+                <h2>Why Learn HTML5?</h2>
+
+                <p>
+                    Learning HTML5 is an important step
+                    for anyone who wants to become a web developer.
+                    It provides many useful features for building
+                    modern websites.
+                </p>
+
+                <ul>
+                    <li>Easy to learn and use.</li>
+                    <li>Supports audio and video.</li>
+                    <li>Helps create structured web pages.</li>
+                    <li>Works with CSS and JavaScript.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Video Tutorial</h2>
+
+                <p>
+                    Watch this video to learn more about HTML5:
+                </p>
+
+                <iframe
+                    src="https://www.youtube.com/embed/UB1030FR-EE"
+                    title="HTML5 Tutorial"
+                    allowfullscreen>
+                </iframe>
+            </section>
+
+        </article>
+
+        <aside id="about">
+
+            <section>
+                <h2>Related Articles</h2>
+
+                <ul>
+                    <li><a href="#article">CSS Flexbox Guide</a></li>
+                    <li><a href="#article">JavaScript Basics</a></li>
+                    <li><a href="#article">Responsive Web Design</a></li>
+                    <li><a href="#article">Introduction to CSS</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>About the Author</h2>
+
+                <p>
+                    Shams Salem is a Management Information
+                    Systems student interested in technology
+                    and web development.
+                </p>
+            </section>
+
+        </aside>
+
+    </main>
+
+    <footer id="contact">
+        <p>Contact: <a href="mailto:shams@example.com">
+            Email Me</a></p>
+
+        <p>&copy; 2026 My Tech Blog. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
