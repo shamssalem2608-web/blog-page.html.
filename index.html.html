@@ -1,113 +1,151 @@
-
+ 
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>التكنولوجيا وتطور الحياة الرقمية</title>
+    <meta name="description" content="A blog article about web development and technology">
+    <title>My Tech Blog - Technology and Digital Life</title>
 </head>
 
 <body>
 
+    <!-- TODO 1 & 2: PAGE HEADER WITH NAVIGATION -->
     <header>
-        <h1>مدونتي التقنية</h1>
+        <h1>My Tech Blog</h1>
 
-        <nav>
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a href="#">الرئيسية</a></li>
-                <li><a href="#">المقالات</a></li>
-                <li><a href="#">من نحن</a></li>
-                <li><a href="#">اتصل بنا</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Articles</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
             </ul>
         </nav>
     </header>
 
+
+    <!-- TODO 3, 4 & 6: MAIN CONTENT WITH ARTICLE -->
     <main>
 
         <article>
+
+            <!-- Article Header -->
             <header>
-                <h2>التكنولوجيا وتطور الحياة الرقمية</h2>
-                <p>بقلم: شمس سالم</p>
+                <h2>Technology and Digital Life</h2>
+
                 <p>
-                    تاريخ النشر:
-                    <time datetime="2026-12-07">7 ديسمبر 2026</time>
+                    By <strong>Shams Salem</strong> |
+                    <time datetime="2026-12-07">
+                        December 7, 2026
+                    </time>
                 </p>
             </header>
 
+
+            <!-- Article Body -->
+            <p>
+                أصبحت التكنولوجيا جزءاً أساسياً من حياتنا اليومية،
+                حيث ساعدت على تسهيل التواصل والوصول إلى المعلومات
+                وإنجاز الكثير من الأعمال بسرعة وسهولة.
+            </p>
+
+            <h3>The Importance of Technology</h3>
+
+            <p>
+                ساهم التطور التكنولوجي في تحسين مجالات التعليم
+                والصحة والعمل، كما وفرت شبكة الإنترنت وسائل
+                متعددة للتعلم والتواصل وتبادل المعرفة.
+            </p>
+
+            <p>
+                وأصبح بإمكان الأشخاص استخدام الأجهزة الرقمية
+                والتطبيقات المختلفة لإنجاز مهامهم اليومية
+                وتطوير مهاراتهم.
+            </p>
+
+
+            <!-- TODO 4: FIGURE WITH IMAGE -->
             <figure>
-                <img src="technology.webp"
-                     alt="صورة تعبر عن التكنولوجيا وتطوير الويب"
-                     width="600">
+                <img
+                    src="technology.webp"
+                    alt="Technology and web development"
+                    width="600">
+
                 <figcaption>
-                    التكنولوجيا ودورها في تطوير الحياة الرقمية
+                    Technology and its role in developing digital life.
                 </figcaption>
             </figure>
 
-            <section>
-                <h3>مقدمة عن التكنولوجيا</h3>
-                <p>
-                    أصبحت التكنولوجيا جزءاً أساسياً من حياتنا اليومية،
-                    حيث ساعدت على تسهيل التواصل والوصول إلى المعلومات
-                    وإنجاز الكثير من الأعمال بسرعة وسهولة.
-                </p>
 
-                <h3>أهمية التكنولوجيا في حياتنا</h3>
-                <p>
-                    ساهم التطور التكنولوجي في تحسين مجالات التعليم
-                    والصحة والعمل، كما وفرت شبكة الإنترنت وسائل
-                    متعددة للتعلم والتواصل وتبادل المعرفة.
-                </p>
+            <h3>The Future of Digital Life</h3>
 
-                <h3>مستقبل الحياة الرقمية</h3>
-                <p>
-                    يستمر التطور الرقمي في تقديم تقنيات جديدة تساعد
-                    الإنسان على الابتكار والإبداع، ولذلك أصبح تعلم
-                    المهارات الرقمية أمراً مهماً لمواكبة المستقبل.
-                </p>
-            </section>
+            <p>
+                يستمر التطور الرقمي في تقديم تقنيات جديدة تساعد
+                الإنسان على الابتكار والإبداع، ولذلك أصبح تعلم
+                المهارات الرقمية أمراً مهماً لمواكبة المستقبل.
+            </p>
 
-            <section>
-                <h3>فيديو عن التكنولوجيا</h3>
-                <iframe
-                    width="560"
-                    height="315"
-                    src="https://www.youtube.com/embed/pQN-pnXPaVg"
-                    title="فيديو تعليمي عن HTML"
-                    allowfullscreen>
-                </iframe>
-            </section>
+
+            <!-- TODO 6: EMBEDDED YOUTUBE VIDEO -->
+            <h3>Video Tutorial</h3>
+
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/pQN-pnXPaVg"
+                title="HTML Tutorial for Beginners"
+                allowfullscreen>
+            </iframe>
 
         </article>
 
-        <aside>
-            <h3>مقالات ذات صلة</h3>
-            <ul>
-                <li><a href="#">أهمية الإنترنت في التعليم</a></li>
-                <li><a href="#">مستقبل الذكاء الاصطناعي</a></li>
-                <li><a href="#">تعلم تصميم المواقع</a></li>
-                <li><a href="#">أثر التكنولوجيا على المجتمع</a></li>
-            </ul>
-
-            <section>
-                <h3>عن الكاتبة</h3>
-                <p>
-                    شمس سالم، طالبة نظم المعلومات الإدارية،
-                    مهتمة بالتكنولوجيا والتصميم الرقمي وتطوير المواقع.
-                </p>
-            </section>
-        </aside>
-
     </main>
 
+
+    <!-- TODO 5: SIDEBAR -->
+    <aside>
+
+        <section>
+            <h3>Related Articles</h3>
+
+            <ul>
+                <li><a href="#">CSS Flexbox Guide</a></li>
+                <li><a href="#">JavaScript Basics</a></li>
+                <li><a href="#">Responsive Design</a></li>
+                <li><a href="#">Introduction to HTML5</a></li>
+            </ul>
+        </section>
+
+
+        <section>
+            <h3>About the Author</h3>
+
+            <p>
+                Shams Salem is a Management Information Systems
+                student interested in technology, digital design,
+                and web development.
+            </p>
+        </section>
+
+    </aside>
+
+
+    <!-- TODO 7: PAGE FOOTER -->
     <footer>
+
         <address>
-            للتواصل:
-            <a href="mailto:shams@example.com">
-                shams@example.com
+            Contact:
+            <a href="mailto:info@myblog.com">
+                info@myblog.com
             </a>
         </address>
 
-        <p>&copy; 2026 مدونتي التقنية. جميع الحقوق محفوظة.</p>
+        <p>
+            &copy; 2026 My Tech Blog. All rights reserved.
+        </p>
+
     </footer>
 
 </body>
